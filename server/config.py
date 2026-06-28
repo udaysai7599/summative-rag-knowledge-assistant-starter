@@ -4,6 +4,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
+
 class Config:
     """Application configuration loaded from environment variables."""
 
@@ -18,4 +19,4 @@ class Config:
     TOP_K = int(os.getenv("TOP_K", "3"))
     TEMPERATURE = float(os.getenv("TEMPERATURE", "0.2"))
 
-    CLIENT_ORIGIN = os.getenv("CLIENT_ORIGIN", "http://localhost:5173")
+    CLIENT_ORIGIN = os.getenv("CLIENT_ORIGIN", "http://localhost:5000")
